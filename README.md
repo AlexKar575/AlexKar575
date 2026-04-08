@@ -12,7 +12,7 @@ Here you can read something about me.
 - **responsibility**
 - **tricky**
 
-**hard skills*
+*hard skills*
 
 - **Foreign languages**
 - **Project management**
