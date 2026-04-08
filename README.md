@@ -4,10 +4,18 @@ I'm student from Russia , OSU named after I.S.Turgenev, group 41MS.
 Here you can read something about me.
 
 
-## Advantages
+**Advantages**
+
+*soft skills*
+
 - **flexibility**
 - **responsibility**
 - **tricky**
+
+**hard skills*
+
+- **Foreign languages**
+- **Project management**
   
 <!--
 **AlexKar575/AlexKar575** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
